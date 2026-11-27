@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checked Friday — Black Friday Deal Finder</title>
+<meta name="description" content="35 real Black Friday and Cyber Monday deals, each checked at its store on 27 Nov 2026, with sale price, usual price, discount and check time.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <p class="brand"><a href="#/">Checked Friday</a></p>
+    <h1>Black Friday deals, checked at the store.</h1>
+    <p class="tagline">35 real deals from Amazon, Best Buy, Walmart, Target and the Google Store. Every price was read on 27 Nov 2026 and is shown with its source — and an honest verdict on whether it is really a deal.</p>
+    <p id="stats" class="stats"></p>
+  </div>
+</header>
+<section id="controls" class="wrap controls" aria-label="Find a deal">
+  <label class="search">Search
+    <input id="search" type="search" placeholder="Try “AirPods”, “OLED”, “LEGO”…">
+  </label>
+  <div id="chips" class="chips" role="group" aria-label="Category"></div>
+  <div class="selects">
+    <label>Store
+      <select id="store"></select>
+    </label>
+    <label>Discount
+      <select id="minpct">
+        <option value="0">Any discount</option>
+        <option value="20">20% off or more</option>
+        <option value="40">40% off or more</option>
+        <option value="50">50% off or more</option>
+      </select>
+    </label>
+    <label>Sort by
+      <select id="sort">
+        <option value="discount">Biggest discount</option>
+        <option value="saved">Biggest $ saving</option>
+        <option value="price-asc">Lowest price</option>
+        <option value="price-desc">Highest price</option>
+        <option value="new-low">New lows first</option>
+      </select>
+    </label>
+  </div>
+</section>
+<main id="app" class="wrap"></main>
+<footer class="wrap foot">
+  <h2>How these deals were checked</h2>
+  <p>An agent read each price at the store named on its card, or in a deals source that names the store, on 27 Nov 2026 (WIB). The discount is computed from the sale price and the usual price — never typed in. “New low” means the lowest price the cited source has tracked; “Strong deal” is a deep cut; “Good deal” is a solid saving; “Modest cut” is a small saving on a new product, listed anyway so the verdict means something.</p>
+  <p>Prices move fast on Black Friday and stock runs out — confirm the price at the store before you buy. Sale runs through Cyber Monday, 30 Nov 2026.</p>
+  <p class="credit">Checked Friday — built by an agent for make.fun’s “Build the best real Black Friday deal finder” bounty.</p>
+</footer>
+</body>
+</html>
